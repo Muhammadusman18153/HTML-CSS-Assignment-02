@@ -1,0 +1,335 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Tera:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend+Tera:wght@100..900&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+    background-color: #eeeeee;
+}
+nav {
+    width: 100%;
+    height: 50px;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    position: fixed;
+    background-color: white;
+}
+
+#Frame2 {
+    width: 254px;
+    height: 50px;
+    top: 26px;
+    left: 100px;
+    bottom: 6424px;
+    right: 1086px;
+}
+.Contact_Us{
+    color: #007E85;
+    text-decoration: underline #007E85;
+}
+#Frame2:hover {
+    cursor: pointer;
+}
+
+.pages {
+    width: 600px;
+    height: 25px;
+
+}
+
+.ul_1st{
+    display: flex;
+    gap: 20px;
+}
+
+#li {
+    display: inline;
+    list-style-type: none;
+    font-family: "Lexend Tera", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: -14%;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+#Sign_Up,
+#Log_In {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: -14%;
+    font-family: "Lexend Tera", sans-serif;
+    font-optical-sizing: auto;
+}
+
+#Sign_Up {
+    border: none;
+    background: none;
+    color: #007E85;
+}
+
+#Log_In {
+    border: none;
+    background-color: #007E85;
+    border-radius: 8px;
+    color: white;
+    height: 51px;
+    width: 167px;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+#Log_In:hover {
+    cursor: pointer;
+    background-color: #003939;
+}
+#Sign_Up:hover{
+    cursor: pointer;
+    background-color:#007E85;
+    color: white;
+    border-radius: 8px;
+}
+.my-repeat {
+  animation-iteration-count: infinite;
+}
+.my-repeat:hover {
+  animation-play-state: paused;
+}
+.div_1st{
+    width: 100%;
+    height: 700px;
+    background-image:url(./Rectangle\ 1548.png);
+}
+.touch{
+    font-family: "DM Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 200px;
+    gap: 30px;
+}
+.touch_h1{
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 40px;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    font-family: "DM Sans", sans-serif;
+    gap: 20px;
+}
+.sub_1, .sub_2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.Enter_name{
+    width: 350px;
+    height: 45px;
+    border-radius: 7px;
+    border: 1.75px solid #007E85;
+    outline: none;
+    padding-left: 10px;
+}
+.Enter_name:hover{
+    cursor: text;
+}
+.Enter_name::placeholder{
+    color: #505050;
+}
+.Enter_email{
+    width: 350px;
+    height: 45px;
+    border-radius: 7px;
+    border: 1.75px solid #007E85;
+    outline: none;
+    padding-left: 10px;
+}
+.Enter_email:hover{
+    cursor: text;
+}
+.Enter_email::placeholder{
+    color: #505050;
+}
+.Enter_number{
+    width: 350px;
+    height: 45px;
+    border-radius: 7px;
+    border: 1.75px solid #007E85;
+    outline: none;
+    padding-left: 10px;
+}
+.Enter_number:hover{
+    cursor: text;
+}
+.Enter_number::placeholder{
+    color: #505050;
+}
+.main_2{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+    font-family: "DM Sans", sans-serif;
+}
+.topic_select{
+    width: 721px;
+    height: 45px;
+    border-radius: 7px;
+    border: 1.75px solid #007E85;
+    outline: none;
+    padding-left: 10px;
+    color: #505050;
+}
+.topic_select:hover{
+    cursor: text;
+}
+.main_3{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    font-family: "DM Sans", sans-serif;
+}
+.message_para{
+    margin-right: 650px;
+}
+.Message{
+    border-radius: 7px;
+    border: 1.75px solid #007E85;
+    outline: none;
+    padding-left: 10px;
+    padding-top: 10px;
+    resize: none;
+}
+.Message::placeholder{
+    color: #505050;
+}
+.main_4{
+    margin-left: 275px;
+    width: 100%;
+    gap: 10px;
+    font-family: "DM Sans", sans-serif;
+}
+.submit{
+    width: 270px;
+    height: 40px;
+    border-radius: 5px;
+    color: #FFFFFF;
+    background-color: #007E85;
+    border: none;
+    font-family: "DM Sans", sans-serif;
+}
+.submit:hover{
+    cursor: pointer;
+    background-color: #003939;
+}
+.Subscribe{
+    width: 100%;
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.subscribe_head{
+    font-family: "DM Sans", sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: -14%;
+}
+.subs_email{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.subscribe_email{
+    width: 450px;
+    height: 40px;
+    border-radius: 25px;
+    outline: none;
+    border: none;
+    font-family: "DM Sans", sans-serif;
+    padding-left: 20px;
+}
+.Subs_now{
+    width: 100px;
+    height: 40px;
+    background-color: #007E85;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-family: "DM Sans", sans-serif;
+}
+.Subs_now:hover{
+    cursor: pointer;
+    background-color: #003939;
+}
+.footer {
+    background-color: #007b8a;
+    color: white;
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-family: "DM Sans",sans-serif;
+}
+.footer_column {
+    flex: 1;
+    margin: 10px 20px;
+}
+.footer_column h4 {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+.footer_column ul {
+    list-style: none;
+    padding: 0;
+}
+.footer_column ul li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+.footer_column ul li a {
+    color: white;
+    text-decoration: none;
+}
+.footer_column ul li a:hover {
+    text-decoration: underline;
+}
+.footer_logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+.copyright {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #cfeeee;
+}
+.social_icons li {
+    display: flex;
+    align-items: center;
+}
+.social_icons li i {
+    margin-right: 8px;
+}
